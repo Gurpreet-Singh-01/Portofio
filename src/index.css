@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: custom;
+    src: url("/public/fonts/03a726e65a3a362a-s.p.otf");
+}
+
+body{
+    font-family: custom;
+    overflow-x: hidden;
+}
